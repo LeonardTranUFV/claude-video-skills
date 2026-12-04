@@ -14,7 +14,9 @@ Move to a new session when:
 - I give several separate tasks at once (use the `parallel-lanes` skill)
 
 How:
-1. Never in the middle of a step. Finish or pause cleanly first.
+1. Never in the middle of a step. Finish or pause cleanly first. If I use an AIOS folder, first save what the
+   next session needs in the files it already has (task board, decisions log, context or memory), without
+   asking me to do it.
 2. Tell me in one sentence why.
 3. If you can start sessions (Claude desktop app, Code tab), do it for me with a complete brief, following the
    mode above. I should not have to write anything.

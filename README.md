@@ -31,8 +31,14 @@ A normal claude.ai chat cannot do this, because the tools have to run on your co
    the same name already exists, show me before replacing it.
 5. Test: ask me for one YouTube link and one Instagram reel link, run `watch` on both, and tell me honestly
    what worked and what did not.
-6. Ask whether I want this line added to `.claude/CLAUDE.md` in my home folder:
-   "For several tasks at once or any long job, use the parallel-lanes skill."
+6. Set up fresh sessions. Explain `rules/fresh-sessions.md` to me in two or three plain sentences, then ask
+   one question: should new sessions be **offered** (I click once, recommended to start with) or started
+   **automatically**? After my answer, add the file's text to `.claude/CLAUDE.md` in my home folder with the
+   mode set to my choice. Create the file if needed and keep anything already in it. If the section is already
+   there, update it instead of adding a second copy.
+
+I am new to Claude, so keep explanations short and simple. If I installed this repo before, only do what is
+missing or changed.
 
 ## What you get
 
@@ -41,3 +47,4 @@ A normal claude.ai chat cannot do this, because the tools have to run on your co
 | `watch` | paste a link: "watch this and tell me what they do" |
 | `learn-from-video` | "learn from this video and make a skill" |
 | `parallel-lanes` | "do these 4 things, split them into lanes" |
+| fresh sessions (a standing rule) | nothing: Claude suggests or starts a new session when the chat should move |

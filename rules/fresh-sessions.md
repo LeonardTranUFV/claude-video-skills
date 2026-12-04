@@ -1,3 +1,9 @@
+## Always work in lanes
+
+When building or doing work with 3 or more steps, use the `parallel-lanes` skill: independent steps run side by
+side, dependent ones in order. A session or lane with 3+ steps of its own splits the big independent ones again with
+helpers. Never two writers on one file, and test everything together before calling it done.
+
 ## Fresh sessions (saves usage)
 
 A long chat re-reads its history on every reply, so it uses up the limit faster. I am new to Claude: help me keep

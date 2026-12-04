@@ -31,17 +31,18 @@ A normal claude.ai chat cannot do this, because the tools have to run on your co
    the same name already exists, show me before replacing it.
 5. Test: ask me for one YouTube link and one Instagram reel link, run `watch` on both, and tell me honestly
    what worked and what did not.
-6. Set up fresh sessions. Explain `rules/fresh-sessions.md` to me in two or three plain sentences, then ask
+6. Set up the standing rules (always work in lanes, and fresh sessions). Explain `rules/fresh-sessions.md` to me in two or three plain sentences, then ask
    one question: should new sessions be **offered** (I click once, recommended to start with) or started
    **automatically**? After my answer, add the file's text to `.claude/CLAUDE.md` in my home folder with the
-   mode set to my choice. Create the file if needed and keep anything already in it. If the section is already
+   mode set to my choice. Create the file if needed and keep anything already in it. If a section is already
    there, update it instead of adding a second copy.
 
 7. If I use an AIOS (a folder that holds my operating manual, such as `AGENTS.md` or `CLAUDE.md`), find it or
    ask me where it is. Show me this short section and add it to that manual after my yes:
 
-   > **Fresh sessions.** Follow the "Fresh sessions" rules in `.claude/CLAUDE.md` in my home folder. Before
-   > moving to a new session, save open tasks and decisions in this AIOS. A new session reads them first.
+   > **Lanes and fresh sessions.** Follow the "Always work in lanes" and "Fresh sessions" rules in
+   > `.claude/CLAUDE.md` in my home folder. Before moving to a new session, save open tasks and decisions in this
+   > AIOS. A new session reads them first.
 
    If `CLAUDE.md` only imports `AGENTS.md`, add it to `AGENTS.md`. If both hold the full manual, add it to both.
    If I also use another AI tool that cannot read my home `CLAUDE.md`, put the full rules in `AGENTS.md`
@@ -57,4 +58,4 @@ missing or changed.
 | `watch` | paste a link: "watch this and tell me what they do" |
 | `learn-from-video` | "learn from this video and make a skill" |
 | `parallel-lanes` | "do these 4 things, split them into lanes" |
-| fresh sessions (a standing rule) | nothing: Claude suggests or starts a new session when the chat should move |
+| lanes and fresh sessions (standing rules) | nothing: Claude splits multi-step work and suggests or starts a new session when the chat should move |
